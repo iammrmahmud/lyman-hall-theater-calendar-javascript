@@ -4,7 +4,7 @@ This project is for Tutorial 10, Session 10.3. It uses HTML, CSS, and JavaScript
 
 ## Project Description
 
-The calendar displays the month of September 2021. It shows the days of the month, highlights the selected date, and displays theater events from the JavaScript events file.
+The calendar displays the month of April 2026. It shows the days of the month, highlights the selected date, and displays theater events from the JavaScript events file.
 
 ## Files Included
 
